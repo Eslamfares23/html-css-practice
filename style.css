@@ -162,7 +162,7 @@ video {
 /* ===== تجربة المسافات ===== */
 .margin-demo {
   margin: 32px 0;
-  padding: 0;
+  padding: 18px;
   border: 2px dashed var(--accent);
   background-color: #fff8ec;
 }
