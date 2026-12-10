@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أساسيات HTML و CSS | صفحة تدريب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>أساسيات HTML و CSS</h1>
+    <p class="subtitle">صفحة واحدة بتطبّق كل اللي خدناه: قوائم وروابط وصور وجداول وصوت وفيديو ومسافات.</p>
+
+    <nav class="menu">
+      <a href="#lists">القوائم</a>
+      <a href="#links">الروابط</a>
+      <a href="#images">الصور</a>
+      <a href="#tables">الجداول</a>
+      <a href="#media">الصوت والفيديو</a>
+      <a href="#spacing">المسافات</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="lists">
+      <h2>1. القوائم Lists</h2>
+      <p>
+        في HTML نوعين أساسيين: <code>&lt;ol&gt;</code> قائمة مرقّمة، و<code>&lt;ul&gt;</code> قائمة نقط.
+        وفي الاتنين كل عنصر جواه <code>&lt;li&gt;</code>، والسمة <code>type</code> بتغيّر شكل الترقيم أو النقطة.
+      </p>
+
+      <h3>قائمة مرقّمة بأرقام رومانية كبيرة (type="I") وجوّاها قائمة نقط مربعة (type="square")</h3>
+      <ol type="I">
+        <li>
+          HTML — الهيكل
+          <ul type="square">
+            <li>الوسوم والعناصر</li>
+            <li>السمات attributes زي src و alt</li>
+          </ul>
+        </li>
+        <li>
+          CSS — التنسيق
+          <ul type="square">
+            <li>الألوان والخطوط</li>
+            <li>المسافات والحدود</li>
+          </ul>
+        </li>
+        <li>
+          التطبيق العملي
+          <ul type="square">
+            <li>الصفحة اللي إحنا فيها دلوقتي</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h3>نفس الفكرة بترقيم حروف صغيرة (type="a")</h3>
+      <ol type="a">
+        <li>افتح محرر الكود</li>
+        <li>اكتب الوسوم بالترتيب</li>
+        <li>افتح الصفحة في المتصفح</li>
+      </ol>
+
+      <h3>قائمة نقط دايرية (type="circle")</h3>
+      <ul type="circle">
+        <li>القايمة المتداخلة تتكتب جوه <code>&lt;li&gt;</code> بتاع القايمة الكبيرة</li>
+        <li>ونقفل <code>&lt;/ul&gt;</code> الأول، بعدين <code>&lt;/li&gt;</code>، بعدين <code>&lt;/ol&gt;</code></li>
+      </ul>
+    </section>
+
+    <section id="links">
+      <h2>2. الروابط Links</h2>
+      <p>
+        اللينك بيتكتب بـ <code>&lt;a href="..."&gt;</code>. ولو عايزه يفتح في تاب جديد تحط
+        <code>target="_blank"</code> ومعاها <code>rel="noopener noreferrer"</code> للأمان.
+      </p>
+      <ul type="disc">
+        <li>
+          لينك خارجي:
+          <a href="https://developer.mozilla.org/ar/docs/Web/HTML" target="_blank" rel="noopener noreferrer">مرجع HTML من MDN</a>
+        </li>
+        <li>لينك جوه نفس الصفحة: <a href="#tables">روح على قسم الجداول</a></li>
+        <li>لينك إيميل: <a href="mailto:student@example.com">ابعتلي رسالة</a></li>
+      </ul>
+
+      <p>وصورة تقدر تكون لينك كمان، يعني <code>&lt;img&gt;</code> جوّه <code>&lt;a&gt;</code>:</p>
+      <a href="https://developer.mozilla.org/ar/" target="_blank" rel="noopener noreferrer">
+        <img src="hero.svg" alt="شعار الصفحة: دليل HTML و CSS" width="160" height="90">
+      </a>
+    </section>
+
+    <section id="images">
+      <h2>3. الصور Images</h2>
+      <p>
+        الصورة بتتكتب بـ <code>&lt;img&gt;</code> وملهاش closing tag. أهم سماتها: <code>src</code> (مسار الصورة)،
+        <code>alt</code> (نص بديل بيظهر لو الصورة مش موجودة وبيتقرأ لـ screen readers)،
+        و<code>width</code> و<code>height</code>.
+      </p>
+      <img src="hero.svg" alt="رسمة بسيطة بتوضّح أساسيات HTML و CSS" width="480" height="270">
+      <p class="note">الملف لازم يكون موجود في نفس المسار اللي مكتوب في <code>src</code>، وإلا هتظهر أيقونة صورة مكسورة.</p>
+    </section>
+
+    <section id="tables">
+      <h2>4. الجداول Tables</h2>
+      <p>
+        الجدول بيتكوّن من <code>&lt;table&gt;</code>، وجوّه <code>&lt;tr&gt;</code> لكل صف،
+        و<code>&lt;th&gt;</code> لخلية العنوان، و<code>&lt;td&gt;</code> لخلية عادية،
+        و<code>&lt;caption&gt;</code> لعنوان الجدول. والخطوط بتتظبط بـ CSS عن طريق
+        <code>border</code> و<code>border-collapse: collapse</code>.
+      </p>
+
+      <table>
+        <caption>جدولي الأسبوعي (نموذج)</caption>
+        <tr>
+          <th>اليوم</th>
+          <th>المحاضرة الأولى</th>
+          <th>المحاضرة الثانية</th>
+        </tr>
+        <tr>
+          <th>السبت</th>
+          <td>تطبيقات الإنترنت</td>
+          <td>تربية رياضية</td>
+        </tr>
+        <tr>
+          <th>الأحد</th>
+          <td rowspan="2">معمل — بلوك ساعتين (rowspan="2")</td>
+          <td>شبكات</td>
+        </tr>
+        <tr>
+          <th>الاثنين</th>
+          <td>قواعد بيانات</td>
+        </tr>
+        <tr>
+          <th>الثلاثاء</th>
+          <td colspan="2">يوم فاضي — مراجعة (colspan="2")</td>
+        </tr>
+      </table>
+
+      <p class="note">
+        <code>colspan</code> بتدمج أعمدة في نفس الصف، و<code>rowspan</code> بتدمج صفوف في نفس العمود.
+      </p>
+    </section>
+
+    <section id="media">
+      <h2>5. الصوت والفيديو</h2>
+      <p>
+        <code>&lt;audio controls&gt;</code> و<code>&lt;video controls&gt;</code> بيستخدموا
+        <code>&lt;source src="..." type="..."&gt;</code>. وسمات مفيدة: <code>loop</code> و<code>muted</code>
+        و<code>autoplay</code>، والفيديو كمان ليه <code>poster</code> (الصورة اللي بتظهر قبل التشغيل).
+      </p>
+
+      <h3>ملف صوت</h3>
+      <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        متصفحك مش بيدعم تشغيل الصوت.
+      </audio>
+
+      <h3>ملف فيديو</h3>
+      <video controls width="480" poster="poster.jpg">
+        <source src="sample-video.mp4" type="video/mp4">
+        متصفحك مش بيدعم تشغيل الفيديو.
+      </video>
+      <p class="note">المتصفحات غالبًا بتمنع <code>autoplay</code> لو الفيديو فيه صوت، وده طبيعي.</p>
+    </section>
+
+    <section id="spacing">
+      <h2>6. المسافات: Margin و Padding</h2>
+      <p>
+        <strong>Margin</strong> مسافة برّه الحد (border)، و<strong>Padding</strong> مسافة جوّه الحد.
+        الاختصار: قيمة واحدة = الأربع جهات، قيمتين = فوق/تحت ثم يمين/شمال،
+        وأربع قيم بالترتيب: فوق، يمين، تحت، شمال.
+      </p>
+
+      <div class="margin-demo">
+        <div class="padding-demo">
+          الصندوق الأصفر حواليه <strong>margin</strong> كبير، والصندوق الأخضر اللي جواه
+          عنده <strong>padding</strong> كبير، فالنص بعيد عن حدّه.
+        </div>
+      </div>
+
+      <h3>توسيط العنصر بـ margin: 0 auto</h3>
+      <div class="center-demo">أنا في النص لأن عندي <code>width: 60%</code> و<code>margin: 0 auto</code>.</div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>صفحة تدريب على أساسيات HTML و CSS — 2026</p>
+  </footer>
+
+</body>
+</html>
