@@ -1,0 +1,193 @@
+/* ===== المتغيرات: ألوان الصفحة كلها في مكان واحد ===== */
+:root {
+  --ink: #14211f;
+  --muted: #5b6b68;
+  --brand: #0f766e;
+  --brand-soft: #e6f4f1;
+  --accent: #f59e0b;
+  --line: #d7e2df;
+  --bg: #f4f8f7;
+}
+
+/* ===== إعدادات عامة ===== */
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.9;
+}
+
+/* ===== الهيدر والقائمة ===== */
+.site-header {
+  background-color: var(--brand);
+  color: #ffffff;
+  padding: 40px 24px 32px;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0 0 8px;
+  font-size: 34px;
+}
+
+.subtitle {
+  margin: 0 auto 24px;
+  max-width: 620px;
+  color: #d7ece8;
+}
+
+.menu a {
+  display: inline-block;
+  margin: 4px;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #14211f;
+}
+
+/* ===== جسم الصفحة: عرض محدود + توسيط بـ margin: 0 auto ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px 56px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  margin-top: 0;
+  padding-bottom: 10px;
+  border-bottom: 3px solid var(--accent);
+  color: var(--brand);
+  font-size: 24px;
+}
+
+h3 {
+  margin-bottom: 8px;
+  font-size: 17px;
+  color: #0b4f49;
+}
+
+/* ===== الكود ===== */
+code {
+  display: inline-block;
+  direction: ltr;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background-color: var(--brand-soft);
+  color: #0b4f49;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+}
+
+.note {
+  padding: 10px 14px;
+  border-right: 4px solid var(--accent);
+  background-color: #fff8ec;
+  color: #6b4a08;
+  font-size: 15px;
+}
+
+/* ===== الروابط والصور ===== */
+a {
+  color: var(--brand);
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ===== الجداول ===== */
+table {
+  width: 100%;
+  margin: 18px 0 10px;
+  border: 1px solid #8fa8a3;
+  border-collapse: collapse;
+}
+
+caption {
+  padding: 8px;
+  font-weight: bold;
+  color: var(--brand);
+}
+
+th,
+td {
+  padding: 10px 12px;
+  border: 1px solid #8fa8a3;
+  text-align: center;
+}
+
+th {
+  background-color: var(--brand-soft);
+  color: #0b4f49;
+}
+
+tr:hover td {
+  background-color: #fbfdfc;
+}
+
+/* ===== الصوت والفيديو ===== */
+audio,
+video {
+  width: 100%;
+  max-width: 480px;
+  margin: 8px 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+/* ===== تجربة المسافات ===== */
+.margin-demo {
+  margin: 32px 0;
+  padding: 0;
+  border: 2px dashed var(--accent);
+  background-color: #fff8ec;
+}
+
+.padding-demo {
+  margin: 0;
+  padding: 28px;
+  border: 2px solid var(--brand);
+  background-color: #ffffff;
+}
+
+.center-demo {
+  width: 60%;
+  margin: 0 auto;
+  padding: 16px;
+  border: 2px solid var(--brand);
+  border-radius: 8px;
+  background-color: var(--brand-soft);
+  text-align: center;
+}
+
+/* ===== الفوتر ===== */
+footer {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
